@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Yologram wordmark: rounded monoline letters, tinted with the theme colour -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:height="23.7dp" android:viewportHeight="62" android:viewportWidth="296" android:width="115dp">
+    <path android:pathData="M6,6 L22,28 M38,6 L22,28 L22,48" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M46,34 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M86,4 L86,46" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M100,34 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M138,34 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M162,22 L162,50 Q162,58 152,58 Q144,58 140,54" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M178,22 L178,46 M178,34 Q179,22 192,22" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M202,34 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M226,22 L226,46" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M240,22 L240,46 M240,34 Q240,22 252,22 Q264,22 264,34 L264,46 M264,34 Q264,22 276,22 Q288,22 288,34 L288,46" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+</vector>
